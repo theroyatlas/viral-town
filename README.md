@@ -1,7 +1,19 @@
 # VIRAL — one whisper, a living town, an evening nobody scripted
 
-> AMD Developer Hackathon ACT III · Track 4 (Create a New Kind of Experience) · Gemma on AMD.
-> **Play it:** https://viral-town.vercel.app · MIT licensed.
+![The town of Mistport with the Recorded runs menu open: replays of real Gemma runs, no new model calls](docs/readme/recorded-runs.jpg)
+
+**Whisper one sentence to a resident and watch a small town react: Gemma decides how each resident understands it,
+and a deterministic engine validates every action and records why it happened.**
+
+- **Play it:** [viral-town.vercel.app](https://viral-town.vercel.app)
+- **No API key needed to see it work:** press **📼 Recorded runs** (bottom right) — it replays real recorded Gemma
+  runs, start to front page, with no model calls. This also works on a local build with no key set.
+- **Run it:** `npm install` → set `TOKENFACTORY_API_KEY` (server-side only) → `npm run dev`.
+  Tests need no key: `node --test lab/test-*.ts` (157 tests). Details: [Run it](#run-it).
+- **Limits:** a long story needs several minutes of model time; a story stops at 22 model decisions; fun has been
+  rated with metrics and AI-assisted ratings, not yet with human players. Details: [Known limits](#known-limits).
+- **Team:** a two-person project for AMD Developer Hackathon ACT III · Track 4 (Create a New Kind of Experience).
+  My part: AI agent testing and iteration. Details: [Team](#team). MIT licensed.
 
 You are not a character in **Mistport** — you are a thought that spreads. The harbor town is getting ready for
 tonight's Lantern Festival at 20:00. Click one of eight residents and whisper **one sentence** — anything. Then watch.
@@ -119,12 +131,15 @@ MIT — see `LICENSE`.
 
 ## Team
 
-VIRAL is a team project by [Roy (@RoyWG925)](https://github.com/RoyWG925) and [Jielle (@jielle2453)](https://github.com/jielle2453).
+VIRAL is a team project by [Roy (@theroyatlas)](https://github.com/theroyatlas) and [Jielle (@jielle2453)](https://github.com/jielle2453).
 
 | Responsibility | Team member |
 |---|---|
-| AI Agent testing and iteration | Roy |
+| AI agent testing and iteration | Roy |
 | Competition materials, interface and visual design | Jielle |
 | Concept and gameplay | Roy and Jielle together |
 
-Division of work confirmed by Roy on 2026-10-19; the original statement is recorded in the [Identity OS contribution proposal](https://github.com/RoyWG925/builder-context/pull/4).
+**My part (Roy):** AI agent testing and iteration — the test suite and playtest tools in `lab/`, the real-model
+playtest batches and the tuning described above.
+<!-- 待擁有者填：我負責的部分（要補細節再寫，例如哪些驗證器／測試／哪幾批 playtest 是我設計的；沒有證據的不要寫） -->
+<!-- 待擁有者填：一句說明隊友的設計稿與素材是怎麼進到這個 repo 的（git 紀錄裡只有我的帳號） -->
